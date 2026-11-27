@@ -2,15 +2,15 @@ class Dijo < Formula
   desc "scriptable, curses-based, digital habit tracker"
   homepage "https://github.com/1995parham/dijo"
   license "MIT"
-  version "v1.8.0"
+  version "v1.9.0"
 
   on_arm do
-    sha256 "04e21b09d30b00dda4d1b6b378eba4ad20bfecc2f8c0f8de3a48d06daabbfd6d"
+    sha256 "426d229a9f6d4b3070a281fbeb880002fc0bd1281dd876588e379313459d5a3a"
     url "https://github.com/1995parham/dijo/releases/download/#{version}/dijo-aarch64-apple-darwin.tar.gz"
   end
 
   on_intel do
-    sha256 "5745fbd4f8c3e0d66b6884caf2b0ad0065b7fbeb71b44a24dc0075d13d49149a"
+    sha256 "e2aa9d47611c2f7e3f9c3902c8189b7fbeb8db7c3e9531af40f98fd8c1bc1b03"
     url "https://github.com/1995parham/dijo/releases/download/#{version}/dijo-x86_64-apple-darwin.tar.gz"
   end
 
