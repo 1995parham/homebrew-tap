@@ -1,6 +1,6 @@
 cask "elabrava" do
-  version "0.5.6"
-  sha256 "054951b35aad907893578252644d85c0139067635d88bcac326e43f4d84fdb89"
+  version "0.6.0"
+  sha256 "9a69c64611ae150192395f1bedc13a006d09350faaf91f1a77a548dca5770bfb"
 
   url "https://github.com/1995parham/elabrava/releases/download/v#{version}/Elabrava-#{version}.zip"
   name "Elabrava"
@@ -13,7 +13,7 @@ cask "elabrava" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Elabrava.app"
 
