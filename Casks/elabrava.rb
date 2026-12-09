@@ -1,6 +1,6 @@
 cask "elabrava" do
-  version "0.8.1"
-  sha256 "1e313b97e77cc1c4d2b9eb2fbfe72a896532bb01755736258d08eac6be424d31"
+  version "0.8.2"
+  sha256 "106f37ba96bdc83452ef7a0e6d494e6f830b54529969b1a804c8ade096a273ab"
 
   url "https://github.com/1995parham/elabrava/releases/download/v#{version}/Elabrava-#{version}.zip"
   name "Elabrava"
